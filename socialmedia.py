@@ -20,9 +20,12 @@ print("WEEKLY SOCIAL MEDIA REPORT")
 
 for name, posts in data.items():
     print(name, "Total:", sum(posts))
+<<<<<<< HEAD
 
 # Create dashboard
 
+=======
+>>>>>>> f6981b0071a7247ff9985a48fef6da3e6db64449
 fig, ax = plt.subplots(2, 2, figsize=(12, 8))
 
 fig.suptitle("Social Media Trends Dashboard")
